@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1 style="color:#065f46;">Prediction Result</h1>
+  <div class="card">
+    <p>Obat yang direkomendasikan untuk data input Anda adalah:</p>
+    <h2 style="color:#10b981;">{{ prediction }}</h2>
+    <a href="{{ url_for('predict') }}">
+      <button>Kembali</button>
+    </a>
+  </div>
+{% endblock %}

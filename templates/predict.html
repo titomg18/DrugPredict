@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1 style="color:#065f46;">Predict Drug</h1>
+  <div class="card">
+    <form method="post">
+      
+      <!-- Age & Na_to_K sejajar -->
+      <div class="field">
+        <label for="Age">Age</label>
+        <input type="number" step="any" name="Age" id="Age" required>
+      </div>
+      <div class="field">
+        <label for="Na_to_K">Na_to_K</label>
+        <input type="number" step="any" name="Na_to_K" id="Na_to_K" required>
+      </div>
+
+      <!-- Sex -->
+      <div class="field">
+        <label for="Sex">Sex</label>
+        <select name="Sex" id="Sex" required>
+          <option value="">-- pilih --</option>
+          <option>F</option>
+          <option>M</option>
+        </select>
+      </div>
+
+      <!-- BP -->
+      <div class="field">
+        <label for="BP">BP</label>
+        <select name="BP" id="BP" required>
+          <option value="">-- pilih --</option>
+          <option>HIGH</option>
+          <option>NORMAL</option>
+          <option>LOW</option>
+        </select>
+      </div>
+
+      <!-- Cholesterol -->
+      <div class="field">
+        <label for="Cholesterol">Cholesterol</label>
+        <select name="Cholesterol" id="Cholesterol" required>
+          <option value="">-- pilih --</option>
+          <option>HIGH</option>
+          <option>NORMAL</option>
+        </select>
+      </div>
+
+      <button type="submit">Predict</button>
+    </form>
+  </div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1 style="color:#065f46;">Model Metrics</h1>
+  <div class="card">
+    <h2>Classification Report</h2>
+    <pre style="background:#f9fafb;padding:12px;border-radius:8px;overflow-x:auto;">
+{{ metrics_text }}
+    </pre>
+    <h2>Decision Tree Visualization</h2>
+    <img src="{{ tree_img }}" alt="decision tree" style="max-width:100%;border-radius:10px;border:1px solid #e5e7eb;padding:8px;background:#fff;">
+  </div>
+{% endblock %}
